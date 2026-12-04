@@ -25,11 +25,11 @@ H-smart4412 계열 보드에서 실행하는 블랙잭 게임입니다.
 
 ## 시연
 
-  [![Video Label](http://img.youtube.com/vi/PqMq_knkyJ0/0.jpg)](https://youtu.be/PqMq_knkyJ0)
+  [![Video Label](https://img.youtube.com/vi/PqMq_knkyJ0/0.jpg)](https://youtu.be/PqMq_knkyJ0)
 
   *일반적으로 게임 진행 후 승리*
 
-  [![Video Label](http://img.youtube.com/vi/B4s2kBhI-HY/0.jpg)](https://youtu.be/B4s2kBhI-HY)
+  [![Video Label](https://img.youtube.com/vi/B4s2kBhI-HY/0.jpg)](https://youtu.be/B4s2kBhI-HY)
 
   *특수 규칙(원 페어)가 적용된 게임 진행*
 
